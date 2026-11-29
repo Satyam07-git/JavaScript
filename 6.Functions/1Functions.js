@@ -76,7 +76,61 @@
 // }
 // console.log(squareNumber(5));
 
-let getExp = (x,y) => {
-    return(x**y);
+// let getExp = (x,y) => {
+//     return(x**y);
+// }
+// console.log(getExp(2,5));
+
+
+// Default Parameter..
+
+// function sayName(myName = "Satyam"){ // "Satyam act as default parameter.."
+//     console.log(myName)
+// }
+// sayName(); // Output:- Satyam
+
+// function sayName(myName = "Satyam"){ 
+//     console.log(myName)
+// }
+// sayName("Satyam Chaurasiya"); // If we pass value..passed value will be output..
+// // Output:- Satyam Chaurasiya
+
+
+// Passing object as default parameter..
+
+// function solve(value={age:15,wt:90,ht:190}){
+//     console.log("Hello",value);
+// }
+// solve();
+
+
+// Passing arrays as default parameter..
+
+// function solve(value = ["Satyam","Rahul","Shivam"]){
+//     console.log("Hello",value);
+// }
+// solve();
+
+
+// null and undefined..
+
+// function solve(value = "Rahul"){
+//     console.log("Hello",value);
+// }
+// solve(null); // Output:- Null
+
+// function solve(value = "Rahul"){
+//     console.log("Hello",value);
+// }
+// solve(undefined); // Output:- Rahul
+
+
+// Function as default parameter....
+
+function getAge(){
+    return 24;
 }
-console.log(getExp(2,5));
+function utility(name="Satyam", age=getAge()){
+    console.log(name," ",age);
+}
+utility();
