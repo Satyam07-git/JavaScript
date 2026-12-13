@@ -17,3 +17,4 @@
 
 // CallStack(Asyn code) --> Browser --> CallBack Queue --> Call Stack(back to it,if callStack is empty(checked by event loop)) --> Code executed
 //
+//
