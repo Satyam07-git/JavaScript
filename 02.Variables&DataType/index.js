@@ -88,3 +88,4 @@
 let marks=false;
 console.log(typeof(marks)); //boolean....
 
+console.log('Hello')
